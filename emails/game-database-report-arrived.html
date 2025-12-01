@@ -1,0 +1,85 @@
+---
+title: ✅ Hibabejelentésedet megkaptuk
+language: hu
+bodyClass: bg-slate-100
+preheader: "Köszönjük a hibabejelentést — megkaptuk, hamarosan feldolgozzuk."
+---
+
+<x-main>
+<div class="bg-slate-100 sm:px-4 font-sans">
+  <table align="center" class="m-0 mx-auto">
+    <tr>
+      <td class="w-[600px] max-w-full">
+        <x-spacer height="24px" />
+
+        <table class="w-full">
+          <tr>
+            <td class="py-8 px-10 sm:p-6 bg-white rounded-xl shadow-sm border border-slate-200">
+              
+              <x-newsletter-header title="✅ Hibabejelentésedet megkaptuk" />
+              
+              
+
+
+              <!-- Intro block -->
+              <div class="mb-6">
+                <p class="mb-2 text-base text-gray-900">Kedves <strong>{{ Bejelentő neve }}</strong>!</p>
+                <p class="mb-0 text-base text-gray-900">Köszönjük, hogy a <strong>{{ Játék neve }}</strong> játékkal kapcsolatos hibabejelentésedet <strong><a href="https://jatekadatbazis.hu" class="text-blue-700 underline">jatekadatbazis.hu</a></strong> oldalunkon keresztül elküldted.</p>
+                <p class="mt-2 text-base text-gray-900">Ez a visszaigazolás megerősíti, hogy a bejelentésed sikeresen beérkezett a rendszerünkbe, és megkezdtük a feldolgozását.</p>
+              </div>
+              <x-divider class="my-6" />
+
+              <!-- Details block -->
+              <div class="mb-6">
+                <h3 class="text-base font-semibold mb-2 text-blue-700">A Bejelentés Részletei</h3>
+                <table class="w-full border-collapse mb-4">
+                  <tr>
+                    <th class="bg-slate-100 text-left font-bold p-2 w-1/3">Játék neve</th>
+                    <td class="p-2">{{ Játék neve }}</td>
+                  </tr>
+                  <tr>
+                    <th class="bg-slate-100 text-left font-bold p-2">Bejelentés ideje</th>
+                    <td class="p-2">{{ Bejelentés ideje }}</td>
+                  </tr>
+                  <tr>
+                    <th class="bg-slate-100 text-left font-bold p-2">Bejelentő neve</th>
+                    <td class="p-2">{{ Bejelentő neve }}</td>
+                  </tr>
+                  <tr>
+                    <th class="bg-slate-100 text-left font-bold p-2">Bejelentő email címe</th>
+                    <td class="p-2">{{ Bejelentő email címe }}</td>
+                  </tr>
+                  <tr>
+                    <th class="bg-slate-100 text-left font-bold p-2">Beküldés helye</th>
+                    <td class="p-2"><a href="https://jatekadatbazis.hu" class="text-blue-700 underline">jatekadatbazis.hu</a></td>
+                  </tr>
+                </table>
+              </div>
+              <x-divider class="my-6" />
+
+              <!-- Problem description block -->
+              <div class="mb-6">
+                <h3 class="text-base font-semibold mb-2 text-blue-700">Probléma Leírása</h3>
+                <div class="border-l-4 border-yellow-400 bg-yellow-50 p-4 whitespace-pre-wrap text-gray-900">
+                  {{ Probléma leírása }}
+                </div>
+              </div>
+              <x-divider class="my-6" />
+              
+
+              
+              <x-signature-haluc-bot/>
+
+            </td>
+          </tr>
+        </table>
+
+        <x-newsletter-footer text="Ez egy automatikus értesítés." />
+
+        <x-spacer height="24px" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+</x-main>
