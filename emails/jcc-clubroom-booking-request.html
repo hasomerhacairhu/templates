@@ -1,0 +1,36 @@
+<x-gmail-white>
+    <p class="mb-2">Kedves Imre!</p>
+
+    <p class="mb-2">
+        Szeretnénk lefoglalni a klubhelyiséget az alábbi programunkhoz:
+    </p>
+
+    <p class="mb-2">
+        <strong>Időpont:</strong> @{{ start_date }}, @{{ start_time }}–@{{lookup this "Vége "}}
+    </p>
+
+    <p class="mb-2">
+        <strong>Program leírása:</strong> @{{lookup this "Program leírása"}}
+    </p>
+
+    <p class="mb-2">
+        <strong>Várható létszám:</strong> @{{lookup this "Várható létszám"}}
+    </p>
+
+    <p class="mb-2">
+        <strong>Résztvevők nevei:</strong> @{{lookup this "Résztvevők nevei"}}
+    </p>
+
+    <p class="mb-2">
+        <strong>Kapcsolattartó:</strong> @{{lookup this "Bejelentő"}}
+    </p>
+
+    <p class="mb-2">
+        Kérlek, jelezd vissza, hogy a klubhelyiség rendelkezésünkre áll-e ebben az időpontban.
+        Ha bármi kérdésed van, keress minket bizalommal!
+    </p>
+
+    <p class="mb-2">Köszönjük,</p>
+
+    <x-signature-saliach />
+</x-gmail-white>
